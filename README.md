@@ -1,5 +1,7 @@
 # 磊科 Netcore N30 Pro：OpenWrt 社区构建
 
+> **新手入口：[快速开始、刷机与基础使用](docs/QUICKSTART.md)** · [下载正式发布包](https://github.com/clre-lab/n30-pro-openwrt/releases/tag/v2027.01.01-n30pro)
+
 针对 **N30 Pro，MT7981B / 512 MiB RAM / 128 MiB SPI-NAND**。这不是磊科官方固件，也不是 OpenWrt 项目发布的正式二进制。设备适配来自 [bfdeh 的固定提交](https://github.com/bfdeh/openwrt/commit/95927965173df3c4ba90232a2e450843d0465e92)（[对应 OpenWrt PR #24316](https://github.com/openwrt/openwrt/pull/24316)）；这里提供通用构建结果、可恢复的精确源码、配置和验收记录。
 
 **先核对机器，不要只看外壳上的「AX3000」。** 本构建的兼容标识是 `netcore,n30-pro`，配置是 `mediatek/filogic → netcore_n30-pro`。不适用于 NX30V2、普通 N30 或 N60。上游还列了 NX35U 别名，此处未验证其硬件版本。已知的一台原机使用原厂版本 `2.0.251231.160302`；这不是对所有同名批次或原厂版本的刷机保证。
