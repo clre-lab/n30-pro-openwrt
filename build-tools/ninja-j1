@@ -1,0 +1,16 @@
+#!/bin/bash
+set -eu
+b="$(cd "$(dirname "$0")/.." && pwd)"
+real="${N30_REAL_NINJA:-$b/pinned/source/staging_dir/host/bin/ninja}"
+if [[ ! -x "$real" || "$real" -ef "$0" ]];then exit 127;fi
+args=()
+while [[ $# -gt 0 ]];do
+  case "$1" in
+    -j) shift; [[ $# -gt 0 ]] || exit 2; shift;;
+    -j[0-9]*) shift;;
+    -t|--) args+=("$@"); break;;
+    *) args+=("$1");shift;;
+  esac
+done
+/usr/bin/python3 "$b/build-tools/settle-cmake-input.py" "$real" "${args[@]}"
+exec "$real" -j1 "${args[@]}"

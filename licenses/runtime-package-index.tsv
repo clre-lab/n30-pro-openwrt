@@ -1,0 +1,177 @@
+package	version	upstream-package-license	recipe	source-archive-or-recipe-name	declared-license-files
+apk-mbedtls	3.0.10_git20261208-r1	GPL-2.0-only	package/system/apk/Makefile	apk-3.0.10_git20261208.tar.zst	LICENSE
+base-files	1~9592796	GPL-2.0	package/base-files/Makefile		
+busybox	1.38.0-r8	GPL-2.0	package/utils/busybox/Makefile	busybox-1.38.0.tar.bz2	LICENSE archival/libarchive/bz/LICENSE
+ca-bundle	20261130-r1	GPL-2.0-or-later MPL-2.0	package/system/ca-certificates/Makefile	ca-certificates_20261130.tar.xz	debian/copyright
+cgi-io	2026.07.21~31cb3c89-r1	GPL-2.0-or-later	package/feeds/packages/cgi-io/Makefile	cgi-io-2026.07.21~31cb3c89.tar.zst	
+curl	8.24.0-r1	MIT	package/feeds/packages/curl/Makefile	curl-8.24.0.tar.xz	COPYING
+dnsmasq-full	2.93-r28	GPL-2.0	package/network/services/dnsmasq/Makefile	dnsmasq-2.93.tar.xz	COPYING
+dropbear	2026.95-r2	MIT	package/network/services/dropbear/Makefile	dropbear-2026.95.tar.bz2	LICENSE libtomcrypt/LICENSE libtommath/LICENSE
+eip197-mini-firmware	20261124-r7	LicenseRef-LICENCE.inside-secure (by linux-firmware WHENCE; package-level metadata empty)	package/firmware/linux-firmware/Makefile	linux-firmware-20261124.tar.xz	LICENSES/LICENCE.inside-secure
+firewall4	2026.12.29~0aaebe8e-r1	ISC	package/network/config/firewall4/Makefile	firewall4-2026.12.29~0aaebe8e.tar.zst	
+fit-check-sign	2026.10-r13	GPL-2.0 GPL-2.0+	package/boot/uboot-tools/Makefile	u-boot-2026.10.tar.bz2	Licenses/README
+fitblk	2	GPL-2.0-only	package/utils/fitblk/Makefile		
+fstools	2026.11.28~b5f65a44-r1	GPL-2.0	package/system/fstools/Makefile	fstools-2026.11.28~b5f65a44.tar.zst	
+fwtool	2025.10.03~04cd252e-r1	GPL-2.0	package/system/fwtool/Makefile	fwtool-2025.10.03~04cd252e.tar.zst	
+getrandom	2026.12.12~e3465c53-r1	GPL-2.0	package/system/ubox/Makefile	ubox-2026.12.12~e3465c53.tar.zst	
+hostapd-common	2026.12.03~96e58eab-r6	BSD-3-Clause	package/network/services/hostapd/Makefile	hostapd-2026.12.03~96e58eab.tar.zst	
+iw	6.17-r3	GPL-2.0	package/network/utils/iw/Makefile	iw-6.17.tar.xz	
+jansson4	2.15.1-r1	MIT	package/libs/jansson/Makefile	jansson-2.15.1.tar.gz	LICENSE
+jshn	2026.11.27~18441876-r1	ISC	package/libs/libubox/Makefile	libubox-2026.11.27~18441876.tar.zst	
+jsonfilter	2026.03.16~b9034210-r1	ISC	package/utils/jsonfilter/Makefile	jsonfilter-2026.03.16~b9034210.tar.zst	
+kernel	6.18.71~767595a049c3438726f8759d9cdd0cb3-r1	GPL-2.0-only (Linux kernel; individual files may have their own licenses and Linux syscall exception)	package/kernel/linux/Makefile	linux-6.18.71.tar.xz	COPYING; LICENSES/
+kmod-cfg80211	6.18.71.7.2-r26	GPL-2.0-only	package/kernel/mac80211/Makefile	backports-7.2.tar.zst	COPYING
+kmod-crypto-aead	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-authenc	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-ccm	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-cmac	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-ctr	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-des	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-gcm	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-geniv	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-gf128	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-ghash	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-hash	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-hmac	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-hw-safexcel	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-kpp	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-lib-chacha20	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-lib-chacha20poly1305	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-lib-curve25519	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-lib-poly1305	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-manager	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-md5	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-null	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-rng	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-seqiv	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-sha1	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-sha256	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-sha3	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-crypto-sha512	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-gpio-button-hotplug	6.18.71-r8	GPL-2.0	package/kernel/gpio-button-hotplug/Makefile		
+kmod-hwmon-core	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-i2c-core	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-leds-gpio	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-lib-crc-ccitt	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-mac80211	6.18.71.7.2-r26	GPL-2.0-only	package/kernel/mac80211/Makefile	backports-7.2.tar.zst	COPYING
+kmod-mt76-connac	6.18.71.2026.12.17~8ff5a5a1-r1	BSD-3-Clause-Clear	package/kernel/mt76/Makefile	mt76-2026.12.17~8ff5a5a1.tar.zst	
+kmod-mt76-core	6.18.71.2026.12.17~8ff5a5a1-r1	BSD-3-Clause-Clear	package/kernel/mt76/Makefile	mt76-2026.12.17~8ff5a5a1.tar.zst	
+kmod-mt7915e	6.18.71.2026.12.17~8ff5a5a1-r1	BSD-3-Clause-Clear	package/kernel/mt76/Makefile	mt76-2026.12.17~8ff5a5a1.tar.zst	
+kmod-mt7981-firmware	6.18.71.2026.12.17~8ff5a5a1-r1	BSD-3-Clause-Clear	package/kernel/mt76/Makefile	mt76-2026.12.17~8ff5a5a1.tar.zst	
+kmod-nf-conntrack	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-conntrack-netlink	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-flow	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-log	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-nat	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-reject	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nf-reject6	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nfnetlink	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nft-core	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nft-fib	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nft-nat	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nft-offload	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-nls-base	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-phy-mtk-tphy	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-ppp	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-pppoe	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-pppox	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-slhc	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-thermal	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-tun	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-udptunnel4	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-udptunnel6	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb-common	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb-core	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb-ledtrig-usbport	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb-xhci-hcd	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb-xhci-mtk	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-usb3	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+kmod-wireguard	6.18.71-r1	GPL-2.0-only	package/kernel/linux/Makefile		COPYING
+libblobmsg-json20261127	2026.11.27~18441876-r1	ISC	package/libs/libubox/Makefile	libubox-2026.11.27~18441876.tar.zst	
+libc	1.2.6-r5	GPL-3.0-with-GCC-exception	package/libs/toolchain/Makefile		
+libcurl4	8.24.0-r1	MIT	package/feeds/packages/curl/Makefile	curl-8.24.0.tar.xz	COPYING
+libgcc1	15.3.0-r5	GPL-3.0-with-GCC-exception	package/libs/toolchain/Makefile		
+libgmp10	6.3.0-r2	GPL-2.0-or-later	package/libs/gmp/Makefile	gmp-6.3.0.tar.gz	
+libiwinfo-data	2026.12.16~fddb8642-r1	GPL-2.0	package/network/utils/iwinfo/Makefile	libiwinfo-2026.12.16~fddb8642.tar.zst	
+libiwinfo20230701	2026.12.16~fddb8642-r1	GPL-2.0	package/network/utils/iwinfo/Makefile	libiwinfo-2026.12.16~fddb8642.tar.zst	
+libjson-c5	0.19-r3	MIT	package/libs/libjson-c/Makefile	json-c-0.19-nodoc.tar.gz	COPYING
+libjson-script20261127	2026.11.27~18441876-r1	ISC	package/libs/libubox/Makefile	libubox-2026.11.27~18441876.tar.zst	
+liblucihttp-ucode	2023.03.15~9b5b683f-r1	ISC	package/feeds/luci/lucihttp/Makefile	lucihttp-2023.03.15~9b5b683f.tar.zst	LICENSE
+liblucihttp0	2023.03.15~9b5b683f-r1	ISC	package/feeds/luci/lucihttp/Makefile	lucihttp-2023.03.15~9b5b683f.tar.zst	LICENSE
+libmbedtls21	3.6.8-r2	GPL-2.0-or-later	package/libs/mbedtls/Makefile	mbedtls-3.6.8.tar.bz2	LICENSE
+libmnl0	1.0.5-r2	LGPL-2.1+	package/libs/libmnl/Makefile	libmnl-1.0.5.tar.bz2	COPYING
+libnetfilter-conntrack3	1.1.1-r1	GPL-2.0-or-later	package/libs/libnetfilter-conntrack/Makefile	libnetfilter_conntrack-1.1.1.tar.xz	COPYING
+libnettle8	3.10.2-r1	GPL-2.0-or-later	package/libs/nettle/Makefile	nettle-3.10.2.tar.gz	COPYING.LESSERv3 COPYINGv2 COPYINGv3
+libnfnetlink0	1.0.2-r1	GPL-2.0+	package/libs/libnfnetlink/Makefile	libnfnetlink-1.0.2.tar.bz2	
+libnftnl11	1.3.2-r1	GPL-2.0-or-later	package/libs/libnftnl/Makefile	libnftnl-1.3.2.tar.xz	COPYING
+libnghttp2-14	1.70.0-r1	MIT	package/feeds/packages/nghttp2/Makefile	nghttp2-1.70.0.tar.xz	COPYING
+libnl-tiny1	2025.12.02~40493a65-r1	LGPL-2.1	package/libs/libnl-tiny/Makefile	libnl-tiny-2025.12.02~40493a65.tar.zst	
+libubox20261127	2026.11.27~18441876-r1	ISC	package/libs/libubox/Makefile	libubox-2026.11.27~18441876.tar.zst	
+libubus20261123	2026.11.23~faa929a7-r1	LGPL-2.1	package/system/ubus/Makefile	ubus-2026.11.23~faa929a7.tar.zst	
+libuci20250120	2026.03.12~74f6277a-r1	LGPL-2.1	package/system/uci/Makefile	uci-2026.03.12~74f6277a.tar.zst	
+libuclient20201210	2026.12.14~33d346a8-r2	ISC	package/libs/uclient/Makefile	uclient-2026.12.14~33d346a8.tar.zst	
+libucode20261009	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+libudebug	2026.09.25~6726e98a	GPL-2.0	package/libs/udebug/Makefile	udebug-2026.09.25~6726e98a.tar.zst	
+libustream-mbedtls20201210	2026.12.16~56be6cb4-r1	ISC	package/libs/ustream-ssl/Makefile	ustream-ssl-2026.12.16~56be6cb4.tar.zst	
+logd	2026.12.12~e3465c53-r1	GPL-2.0	package/system/ubox/Makefile	ubox-2026.12.12~e3465c53.tar.zst	
+luci	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci/Makefile		
+luci-app-firewall	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-app-firewall/Makefile		
+luci-app-package-manager	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-app-package-manager/Makefile		
+luci-base	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-base/Makefile		LICENSE NOTICE
+luci-lib-uqr	26.365.41775~44f0116	MIT	package/feeds/luci/luci-lib-uqr/Makefile		
+luci-light	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-light/Makefile		
+luci-mod-admin-full	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-mod-admin-full/Makefile		
+luci-mod-network	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-mod-network/Makefile		
+luci-mod-status	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-mod-status/Makefile		
+luci-mod-system	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-mod-system/Makefile		
+luci-proto-ipv6	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-proto-ipv6/Makefile		
+luci-proto-ppp	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-proto-ppp/Makefile		
+luci-proto-wireguard	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-proto-wireguard/Makefile		
+luci-theme-bootstrap	26.365.41775~44f0116	Apache-2.0	package/feeds/luci/luci-theme-bootstrap/Makefile		
+mt7981-wo-firmware	20261124-r7	LicenseRef-LICENCE.mediatek (by linux-firmware WHENCE; package-level metadata empty)	package/firmware/linux-firmware/Makefile	linux-firmware-20261124.tar.xz	LICENSES/LICENCE.mediatek
+mtd	30	GPL-2.0+	package/system/mtd/Makefile		
+netifd	2026.12.23~58202c3d-r2	GPL-2.0	package/network/config/netifd/Makefile	netifd-2026.12.23~58202c3d.tar.zst	
+nftables-json	1.1.7-r1	GPL-2.0	package/network/utils/nftables/Makefile	nftables-1.1.7.tar.xz	COPYING
+odhcp6c	2026.12.11~3f071959-r1	GPL-2.0	package/network/ipv6/odhcp6c/Makefile	odhcp6c-2026.12.11~3f071959.tar.zst	
+odhcpd-ipv6only	2026.12.06~2ff11d6b-r1	GPL-2.0	package/network/services/odhcpd/Makefile	odhcpd-2026.12.06~2ff11d6b.tar.zst	
+openwrt-keyring	2025.12.10~f0670054-r1	GPL-2.0	package/system/openwrt-keyring/Makefile	openwrt-keyring-2025.12.10~f0670054.tar.zst	
+ppp	2.5.5-r2	BSD-4-Clause	package/network/services/ppp/Makefile	ppp-2.5.5.tar.gz	
+ppp-mod-pppoe	2.5.5-r2	BSD-4-Clause	package/network/services/ppp/Makefile	ppp-2.5.5.tar.gz	
+procd	2026.12.14~e9c33ebe-r1	GPL-2.0	package/system/procd/Makefile	procd-2026.12.14~e9c33ebe.tar.zst	
+procd-seccomp	2026.12.14~e9c33ebe-r1	GPL-2.0	package/system/procd/Makefile	procd-2026.12.14~e9c33ebe.tar.zst	
+procd-ujail	2026.12.14~e9c33ebe-r1	GPL-2.0	package/system/procd/Makefile	procd-2026.12.14~e9c33ebe.tar.zst	
+resolveip	2	GPL-2.0	package/network/utils/resolveip/Makefile		
+rpcd	2026.10.28~469d7852-r1	ISC	package/system/rpcd/Makefile	rpcd-2026.10.28~469d7852.tar.zst	
+rpcd-mod-file	2026.10.28~469d7852-r1	ISC	package/system/rpcd/Makefile	rpcd-2026.10.28~469d7852.tar.zst	
+rpcd-mod-iwinfo	2026.10.28~469d7852-r1	ISC	package/system/rpcd/Makefile	rpcd-2026.10.28~469d7852.tar.zst	
+rpcd-mod-luci	20261212-r1	Apache-2.0	package/feeds/luci/rpcd-mod-luci/Makefile		
+rpcd-mod-rrdns	20170710	Apache-2.0	package/feeds/luci/rpcd-mod-rrdns/Makefile		
+rpcd-mod-ucode	2026.10.28~469d7852-r1	ISC	package/system/rpcd/Makefile	rpcd-2026.10.28~469d7852.tar.zst	
+ubi-utils	2.3.1-r1	GPLv2	package/utils/mtd-utils/Makefile	mtd-utils-2.3.1.tar.bz2	
+uboot-envtools	2026.10-r13	GPL-2.0 GPL-2.0+	package/boot/uboot-tools/Makefile	u-boot-2026.10.tar.bz2	Licenses/README
+ubox	2026.12.12~e3465c53-r1	GPL-2.0	package/system/ubox/Makefile	ubox-2026.12.12~e3465c53.tar.zst	
+ubus	2026.11.23~faa929a7-r1	LGPL-2.1	package/system/ubus/Makefile	ubus-2026.11.23~faa929a7.tar.zst	
+ubusd	2026.11.23~faa929a7-r1	LGPL-2.1	package/system/ubus/Makefile	ubus-2026.11.23~faa929a7.tar.zst	
+uci	2026.03.12~74f6277a-r1	LGPL-2.1	package/system/uci/Makefile	uci-2026.03.12~74f6277a.tar.zst	
+uclient-fetch	2026.12.14~33d346a8-r2	ISC	package/libs/uclient/Makefile	uclient-2026.12.14~33d346a8.tar.zst	
+ucode	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-digest	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-fs	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-html	1	ISC	package/feeds/luci/ucode-mod-html/Makefile		
+ucode-mod-log	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-nl80211	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-rtnl	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-ubus	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-uci	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+ucode-mod-uloop	2026.12.13~fda347dd-r1	ISC	package/utils/ucode/Makefile	ucode-2026.12.13~fda347dd.tar.zst	
+uhttpd	2026.11.05~93b05e0b-r2	ISC	package/network/services/uhttpd/Makefile	uhttpd-2026.11.05~93b05e0b.tar.zst	
+uhttpd-mod-ubus	2026.11.05~93b05e0b-r2	ISC	package/network/services/uhttpd/Makefile	uhttpd-2026.11.05~93b05e0b.tar.zst	
+urandom-seed	3	GPL-2.0-only	package/system/urandom-seed/Makefile		
+urngd	2025.10.03~f17e33d9-r1	GPL-2.0 BSD-3-Clause	package/system/urngd/Makefile	urngd-2025.10.03~f17e33d9.tar.zst	
+usign	2025.10.03~c4c72b1b-r1	ISC	package/system/usign/Makefile	usign-2025.10.03~c4c72b1b.tar.zst	
+ustp	2026.10.28~1be05eb1-r2	GPL-2.0	package/network/services/ustp/Makefile	ustp-2026.10.28~1be05eb1.tar.zst	
+wifi-scripts	1.0-r13	GPL-2.0	package/network/config/wifi-scripts/Makefile		
+wireguard-tools	1.0.20260223-r6	GPL-2.0	package/network/utils/wireguard-tools/Makefile	wireguard-tools-1.0.20260223.tar.xz	COPYING
+wireless-regdb	2026.09.03-r1	ISC	package/firmware/wireless-regdb/Makefile	wireless-regdb-2026.09.03.tar.xz	LICENSE
+wpad-basic-mbedtls	2026.12.03~96e58eab-r6	BSD-3-Clause	package/network/services/hostapd/Makefile	hostapd-2026.12.03~96e58eab.tar.zst	
+zlib	2.3.3-r2	Zlib	package/libs/zlib/Makefile	zlib-2.3.3.tar.zst	LICENSE.md

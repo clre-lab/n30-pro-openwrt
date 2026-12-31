@@ -1,0 +1,46 @@
+diff --git a/include/meson.mk b/include/meson.mk
+index 187222f..c42cadc 100644
+--- a/include/meson.mk
++++ b/include/meson.mk
+@@ -74,7 +74,7 @@ PYTHON_BIN:=$(STAGING_DIR_HOSTPKG)/bin/$(PYTHON)
+ endif
+ 
+ define Meson
+-	$(2) $(PYTHON_BIN) $(STAGING_DIR_HOST)/bin/meson.py $(1)
++	$(2) $(PYTHON_BIN) $(N30_MESON_SETTLE_HELPER) $(STAGING_DIR_HOST)/bin/meson.py $(1)
+ endef
+ 
+ define Meson/CreateNativeFile
+diff --git a/include/package-defaults.mk b/include/package-defaults.mk
+index 4d786d4..727cca4 100644
+--- a/include/package-defaults.mk
++++ b/include/package-defaults.mk
+@@ -108,6 +108,12 @@ CONFIGURE_VARS = \
+ 
+ CONFIGURE_PATH = .
+ CONFIGURE_CMD = ./configure
++# Optional host-only WSL timestamp workaround; run the same original configure.
++ifneq ($(N30_AUTOCONF_SETTLE_HELPER),)
++  ifneq ($(filter %/package/network/services/ppp %/package/libs/musl-fts %/feeds/packages/net/curl %/package/feeds/packages/curl,$(CURDIR)),)
++    CONFIGURE_CMD = $(N30_AUTOCONF_SETTLE_HELPER)
++  endif
++endif
+ 
+ replace_script=$(FIND) $(1) -name $(2) | $(XARGS) chmod u+w; \
+ 	       $(FIND) $(1) -name $(2) | $(XARGS) -n1 cp --remove-destination \
+diff --git a/tools/elfutils/Makefile b/tools/elfutils/Makefile
+index 11bba2b..6b08f43 100644
+--- a/tools/elfutils/Makefile
++++ b/tools/elfutils/Makefile
+@@ -121,6 +121,11 @@ HOST_CONFIGURE_VARS += \
+ 	ac_cv_search__obstack_free=yes \
+ 	ac_cv_buildid=yes
+ 
++# A config.status recheck should see the same four answers as the first configure.
++ifeq ($(N30_WSL_ELFUTILS_RECHECK),1)
++  HOST_MAKE_FLAGS += $(filter ac_cv_search_argp_parse=% ac_cv_search_fts_close=% ac_cv_search__obstack_free=% ac_cv_buildid=%,$(HOST_CONFIGURE_VARS))
++endif
++
+ Hooks/HostConfigure/Pre := Host/Gnulib/Prepare $(Hooks/HostConfigure/Pre)
+ Hooks/HostCompile/Pre := Host/Gnulib/Compile $(Hooks/HostCompile/Pre)
+ 

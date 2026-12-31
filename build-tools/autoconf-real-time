@@ -1,0 +1,13 @@
+#!/usr/bin/python3
+"""Used only on the original, observed PPP/musl-fts Autotools invocations.
+Wait for wall time to exceed actual generated configure mtime; never modify inputs or configure tests."""
+import os,sys,time
+from pathlib import Path
+x=Path.cwd()/'configure'
+if not (x.is_file() and os.access(x,os.X_OK)):raise SystemExit("original configure missing or nonexecutable")
+a=time.monotonic();t=x.stat().st_mtime_ns
+while time.time_ns()<t+16_000_000_000:
+ if time.monotonic()-a>90:raise SystemExit("Wall clock has not caught up after 90s; refusing to bypass the original configure.")
+ time.sleep(.25)
+if time.monotonic()-a>.2:print("WSL Autotools configure input settled normally in",round(time.monotonic()-a,1),"s",flush=True)
+os.execv("./configure",["./configure",*sys.argv[1:]])

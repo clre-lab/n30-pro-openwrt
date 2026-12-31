@@ -1,0 +1,11 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.patch text eol=lf
+*.sha256 text eol=lf
+*.tsv text eol=lf
+*.itb binary
+*.fip binary
+*.bin binary
+*.pack binary
+*.tar binary

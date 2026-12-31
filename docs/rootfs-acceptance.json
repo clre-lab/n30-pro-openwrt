@@ -1,0 +1,91 @@
+{
+  "initramfs": {
+    "regularFilesInspected": 963,
+    "checks": {
+      "factoryDefaultRootField": "unconfigured (set on isolated Ethernet before connecting any uplink)",
+      "usr/bin/wg": {
+        "bytes": 50204,
+        "sha256": "67709e872afebe0ba0e2032963e7f7865212473e183580e232217eb2b3d5cfd0"
+      },
+      "usr/sbin/dnsmasq": {
+        "bytes": 384043,
+        "sha256": "bb68fa744e4134ee338f828c44e552327a00f593c095686c65b78b9ae658061a"
+      },
+      "usr/sbin/hostapd": "wpad",
+      "usr/sbin/wpa_supplicant": "wpad",
+      "usr/sbin/wpad": {
+        "bytes": 1147697,
+        "sha256": "1f72bd1fa5f1ca95ada851403b9b090e2460734061934a8fe0d21bc9396d922e"
+      },
+      "www/cgi-bin/luci": {
+        "bytes": 660,
+        "sha256": "aced6c9b2e621bb6e1dd1bb7d675925e9325ed901f49b1aabb0696a06942dacb"
+      }
+    },
+    "firmwareFilesSha256": {
+      "lib/firmware/inside-secure/eip197_minifw/ifpp.bin": "960cc0b964bb0dc76deb9132d6a087c3c1005552dcf726323a64c9f08bf46f8c",
+      "lib/firmware/inside-secure/eip197_minifw/ipue.bin": "3d5bdc2ed1ce3e2b776039222ed94cec1aeb791e86f1cafd3b5208d5004bea9b",
+      "lib/firmware/mediatek/mt7981_rom_patch.bin": "1cd38eaa68820ee35fbe58863b3e14d4f47be3b2e74d1d8b6ca279cb6bb5f07d",
+      "lib/firmware/mediatek/mt7981_wa.bin": "5b838a854838b978a4b846628daf4fdf329d8fe44b5819532d8c6f525122905d",
+      "lib/firmware/mediatek/mt7981_wm.bin": "e09cecd2931d537c78b3dbda4a1afc10677535616cda1e1336f65f06c1b24ca8",
+      "lib/firmware/mediatek/mt7981_wo.bin": "2d69d4cb56d4808727e8ab1bf9a9abfc61657f9803c284bf39017f1872af9dd1",
+      "lib/firmware/regulatory.db": "c682b8e0f2f61385929586409f092638ba84dd795503d220be15b5c3d16dd75d"
+    },
+    "presentPublicApkKeys": [
+      "etc/apk/keys/openwrt-snapshots.pem",
+      "etc/apk/keys/public-key.pem"
+    ],
+    "deviceOverlayOrPersonalAccountCredentialsFound": false
+  },
+  "squashfs": {
+    "regularFilesInspected": 962,
+    "checks": {
+      "usr/sbin/dnsmasq": {
+        "bytes": 384043,
+        "sha256": "bb68fa744e4134ee338f828c44e552327a00f593c095686c65b78b9ae658061a"
+      },
+      "usr/sbin/hostapd": "wpad",
+      "usr/sbin/wpa_supplicant": "wpad",
+      "usr/sbin/wpad": {
+        "bytes": 1147697,
+        "sha256": "1f72bd1fa5f1ca95ada851403b9b090e2460734061934a8fe0d21bc9396d922e"
+      },
+      "usr/bin/wg": {
+        "bytes": 50204,
+        "sha256": "67709e872afebe0ba0e2032963e7f7865212473e183580e232217eb2b3d5cfd0"
+      },
+      "factoryDefaultRootField": "unconfigured (set on isolated Ethernet before connecting any uplink)",
+      "www/cgi-bin/luci": {
+        "bytes": 660,
+        "sha256": "aced6c9b2e621bb6e1dd1bb7d675925e9325ed901f49b1aabb0696a06942dacb"
+      }
+    },
+    "firmwareFilesSha256": {
+      "lib/firmware/inside-secure/eip197_minifw/ifpp.bin": "960cc0b964bb0dc76deb9132d6a087c3c1005552dcf726323a64c9f08bf46f8c",
+      "lib/firmware/inside-secure/eip197_minifw/ipue.bin": "3d5bdc2ed1ce3e2b776039222ed94cec1aeb791e86f1cafd3b5208d5004bea9b",
+      "lib/firmware/mediatek/mt7981_rom_patch.bin": "1cd38eaa68820ee35fbe58863b3e14d4f47be3b2e74d1d8b6ca279cb6bb5f07d",
+      "lib/firmware/mediatek/mt7981_wa.bin": "5b838a854838b978a4b846628daf4fdf329d8fe44b5819532d8c6f525122905d",
+      "lib/firmware/mediatek/mt7981_wm.bin": "e09cecd2931d537c78b3dbda4a1afc10677535616cda1e1336f65f06c1b24ca8",
+      "lib/firmware/mediatek/mt7981_wo.bin": "2d69d4cb56d4808727e8ab1bf9a9abfc61657f9803c284bf39017f1872af9dd1",
+      "lib/firmware/regulatory.db": "c682b8e0f2f61385929586409f092638ba84dd795503d220be15b5c3d16dd75d"
+    },
+    "presentPublicApkKeys": [
+      "etc/apk/keys/openwrt-snapshots.pem",
+      "etc/apk/keys/public-key.pem"
+    ],
+    "deviceOverlayOrPersonalAccountCredentialsFound": false
+  },
+  "wpadObjectScopes": [
+    "build/hostapd",
+    "build/wpa_supplicant"
+  ],
+  "independentSourceDefinitions": [
+    "hostapd_multi.a:config_file.o:00000000 T hostapd_config_read",
+    "hostapd_multi.a:eap_register.o:00000000 T eap_server_register_methods",
+    "wpa_supplicant_multi.a:eap_register.o:00000000 T eap_register_methods",
+    "wpa_supplicant_multi.a:config_file.o:00000000 T wpa_config_read",
+    "wpa_supplicant_multi.a:config_file.o:00000000 T wpa_config_write"
+  ],
+  "runtimePackageCount": 176,
+  "testingBoundary": "Offline container integrity, structure and generic contents only. Not a hardware, RF, security, or vendor compatibility certification."
+}

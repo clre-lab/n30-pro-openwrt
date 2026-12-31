@@ -1,0 +1,37 @@
+{
+  "checked_at": "2027-01-01T00:49:00+08:00",
+  "scope": "one matching Netcore N30 Pro; onsite test reported by integration operator",
+  "started_from": "NAND persistent SquashFS/UBI, not solely initramfs",
+  "openwrt_release": "r0-9592796",
+  "linux": "6.18.71",
+  "observed_ubi_volumes": [
+    "fit",
+    "rootfs_data",
+    "ubootenv",
+    "ubootenv2"
+  ],
+  "ubi_bad_blocks_reported_on_this_sample": 0,
+  "overlay_read_write": true,
+  "factory_calibration_unchanged": true,
+  "luci_http_status": 200,
+  "tools_seen": [
+    "wg",
+    "dnsmasq"
+  ],
+  "not_tested_at_this_checkpoint": [
+    "Wi-Fi client connectivity and throughput",
+    "WAN routing",
+    "wide hardware revision compatibility",
+    "soak/power-loss tests"
+  ],
+  "private_equipment_identifiers_and_digests_included": false,
+  "wireless_followup": {
+    "date_beijing": "2027-01-01",
+    "scope": "AP-side observation on the same physical unit; no client associated or timed test in this record",
+    "five_ghz_radio_up": true,
+    "ap_frequency_mhz": 5180,
+    "ap_channel_width_mhz": 80,
+    "ap_security_mode": "WPA2/WPA3 mixed",
+    "two_point_four_ghz_disabled": true
+  }
+}

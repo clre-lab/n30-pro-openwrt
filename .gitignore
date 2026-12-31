@@ -1,0 +1,11 @@
+dist/
+work/
+*.itb
+*.fip
+*.bin
+*.pack
+*.tar
+*.key
+*.pem
+*.bak
+.env

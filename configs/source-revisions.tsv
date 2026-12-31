@@ -1,0 +1,4 @@
+component	commit	upstream
+openwrt	95927965173df3c4ba90232a2e450843d0465e92	https://github.com/bfdeh/openwrt.git
+packages	9f96ceb3194ee7db1ee3a7a4da02b3eb8b640071	https://git.openwrt.org/feed/packages.git
+luci	44f01161941456bf042f8d31181fabd4c4ce180f	https://git.openwrt.org/project/luci.git

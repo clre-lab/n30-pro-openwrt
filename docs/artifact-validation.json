@@ -1,0 +1,181 @@
+{
+  "checked": "offline only; no boot, flash or hardware verification",
+  "sha256": {
+    "openwrt-mediatek-filogic-netcore_n30-pro-spim-nand-preloader.bin": "ad4884dabd73469851c310ceef007a9e0c5347eb81373941be0940936aff8eba",
+    "openwrt-mediatek-filogic-netcore_n30-pro-spim-nand-bl31-uboot.fip": "9cc91fbf91fadd5dfd19d507cfffa0c6eabd7d296fbbab906dad3a244fbcdc75",
+    "openwrt-mediatek-filogic-netcore_n30-pro-initramfs.itb": "0273b9c2f1357ad922d52aac5166c7bc31742f7bba168fd646e84e62ca1c6aac",
+    "openwrt-mediatek-filogic-netcore_n30-pro-squashfs-sysupgrade.itb": "beabbad472c135c7ed39103b36b6e0666a53e32b4d2a71a59a42000c96c34331"
+  },
+  "sourceHead": "95927965173df3c4ba90232a2e450843d0465e92",
+  "bootChain": {
+    "bl2": "verified against staged mt7981 spim-nand DDR3-1866 BL2",
+    "fip": "verified against N30 Pro U-Boot FIP",
+    "fipOffsetsAndSizes": [
+      [
+        136,
+        37524
+      ],
+      [
+        37660,
+        796624
+      ]
+    ]
+  },
+  "matchedUpstreamChecksumIndex": [
+    "openwrt-mediatek-filogic-netcore_n30-pro-spim-nand-preloader.bin",
+    "openwrt-mediatek-filogic-netcore_n30-pro-spim-nand-bl31-uboot.fip",
+    "openwrt-mediatek-filogic-netcore_n30-pro-initramfs.itb",
+    "openwrt-mediatek-filogic-netcore_n30-pro-squashfs-sysupgrade.itb"
+  ],
+  "profile": {
+    "device": "netcore_n30-pro",
+    "target": "mediatek/filogic",
+    "titles": [
+      {
+        "model": "N30 Pro",
+        "vendor": "Netcore"
+      },
+      {
+        "model": "NX35U",
+        "vendor": "netis"
+      }
+    ]
+  },
+  "sysupgradeMetadata": {
+    "supported_devices": [
+      "netcore,n30-pro"
+    ],
+    "version": {
+      "dist": "OpenWrt",
+      "version": "SNAPSHOT",
+      "revision": "r0-9592796",
+      "target": "mediatek/filogic",
+      "board": "netcore_n30-pro"
+    },
+    "compat_version": "1.0"
+  },
+  "initramfsFit": {
+    "actualCompatible": "netcore,n30-pro",
+    "actualUbiReg": [
+      "0x580000",
+      "0x7a80000"
+    ],
+    "imageTypes": [
+      "kernel",
+      "ramdisk",
+      "flat_dt"
+    ],
+    "configurationNodes": [
+      "config-1"
+    ]
+  },
+  "sysupgradeFit": {
+    "actualCompatible": "netcore,n30-pro",
+    "actualUbiReg": [
+      "0x580000",
+      "0x7a80000"
+    ],
+    "imageTypes": [
+      "kernel",
+      "flat_dt",
+      "filesystem"
+    ],
+    "configurationNodes": [
+      "config-1"
+    ]
+  },
+  "fitPayloadIntegrity": {
+    "initramfs": {
+      "defaultConfiguration": "config-1",
+      "verifiedPayloads": {
+        "fdt-1": {
+          "bytes": 26493,
+          "matchedEmbeddedHashes": {
+            "crc32": "82938a73",
+            "sha1": "1908bcad720030a604252f6cc61ece775cb21403"
+          },
+          "sha256": "938ac2c85f2ce2b09ddf55f2d8f54df1871bea03b329daf0bb09a24b988e7b1d",
+          "type": "flat_dt"
+        },
+        "initrd-1": {
+          "bytes": 6152460,
+          "matchedEmbeddedHashes": {
+            "crc32": "2d269a30",
+            "sha1": "6b95c9cc3ca8901edcc634b8c83c76c52851d4a5"
+          },
+          "sha256": "b0a76f70304c23d94de9f8f5c77be7b126592f716e347b7039eb3b07ac717aaf",
+          "type": "ramdisk"
+        },
+        "kernel-1": {
+          "bytes": 4649532,
+          "matchedEmbeddedHashes": {
+            "crc32": "77eeb5a6",
+            "sha1": "3f7e7e2558b04a12eb365655c672af39b9a68da2"
+          },
+          "sha256": "c9383cd73e7edd7cd71b72d58474a2cb4b48c8af278f3f35576fc2ee831f7575",
+          "type": "kernel"
+        }
+      }
+    },
+    "sysupgrade": {
+      "defaultConfiguration": "config-1",
+      "verifiedPayloads": {
+        "fdt-1": {
+          "bytes": 26493,
+          "matchedEmbeddedHashes": {
+            "crc32": "82938a73",
+            "sha1": "1908bcad720030a604252f6cc61ece775cb21403"
+          },
+          "sha256": "938ac2c85f2ce2b09ddf55f2d8f54df1871bea03b329daf0bb09a24b988e7b1d",
+          "type": "flat_dt"
+        },
+        "kernel-1": {
+          "bytes": 6147920,
+          "matchedEmbeddedHashes": {
+            "crc32": "b62838f4",
+            "sha1": "cc7cb8089f318eef96bf5f6f8dc4e98cc8aa97a4"
+          },
+          "sha256": "c5432215d10757a6ff3d51326f0c72323eab396f73ec7770003492adb4eae43f",
+          "type": "kernel"
+        },
+        "rootfs-1": {
+          "bytes": 6610944,
+          "matchedEmbeddedHashes": {
+            "crc32": "34739c89",
+            "sha1": "4cf55e49b1a3550170e06215a17cc53e6885da44"
+          },
+          "sha256": "dae289028593100468ddb60809af5ecc23de28460bb10fe93a6d432683a4611c",
+          "squashfs": {
+            "confirmedFiles": [
+              "usr/bin/wg",
+              "usr/sbin/dnsmasq"
+            ],
+            "superblock": [
+              "Found a valid SQUASHFS 4:0 superblock on the extracted rootfs payload.",
+              "Creation or last append time Wed Dec 30 00:21:15 2026",
+              "Filesystem size 6609864 bytes (6454.95 Kbytes / 6.30 Mbytes)",
+              "Compression xz"
+            ],
+            "targetRelease": [
+              "DISTRIB_TARGET='mediatek/filogic'"
+            ]
+          },
+          "type": "filesystem"
+        }
+      }
+    }
+  },
+  "runtimePackages": {
+    "manifest": "openwrt-mediatek-filogic-netcore_n30-pro.manifest",
+    "present": [
+      "ca-bundle",
+      "curl",
+      "dnsmasq-full",
+      "kmod-tun",
+      "kmod-wireguard",
+      "luci",
+      "luci-proto-wireguard",
+      "wireguard-tools"
+    ]
+  }
+}
